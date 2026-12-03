@@ -93,6 +93,7 @@
 | [0217-contains-duplicate](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0283-move-zeroes) |
+| [0334-increasing-triplet-subsequence](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0334-increasing-triplet-subsequence) |
 | [0349-intersection-of-two-arrays](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -343,6 +344,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0011-container-with-most-water) |
+| [0334-increasing-triplet-subsequence](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0334-increasing-triplet-subsequence) |
 | [0455-assign-cookies](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0561-array-partition) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
@@ -465,4 +467,8 @@
 | ------- |
 | [0463-island-perimeter](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0463-island-perimeter) |
 | [0733-flood-fill](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0733-flood-fill) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0334-increasing-triplet-subsequence](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0334-increasing-triplet-subsequence) |
 <!---LeetCode Topics End-->
