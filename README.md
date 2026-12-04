@@ -104,6 +104,7 @@
 | [0575-distribute-candies](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0575-distribute-candies) |
 | [0645-set-mismatch](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0645-set-mismatch) |
 | [0697-degree-of-an-array](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0697-degree-of-an-array) |
+| [0704-binary-search](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0713-subarray-product-less-than-k) |
 | [0733-flood-fill](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0733-flood-fill) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0747-largest-number-at-least-twice-of-others) |
@@ -181,6 +182,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0367-valid-perfect-square](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0441-arranging-coins) |
+| [0704-binary-search](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
