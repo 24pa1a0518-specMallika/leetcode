@@ -114,6 +114,7 @@
 | [0766-toeplitz-matrix](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0766-toeplitz-matrix) |
 | [0819-most-common-word](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0819-most-common-word) |
 | [0867-transpose-matrix](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0867-transpose-matrix) |
+| [0881-boats-to-save-people](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1207-unique-number-of-occurrences](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/1207-unique-number-of-occurrences) |
@@ -289,6 +290,7 @@
 | [0561-array-partition](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0561-array-partition) |
 | [0645-set-mismatch](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0645-set-mismatch) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0747-largest-number-at-least-twice-of-others) |
+| [0881-boats-to-save-people](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
@@ -338,6 +340,7 @@
 | [0392-is-subsequence](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0392-is-subsequence) |
 | [0455-assign-cookies](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0455-assign-cookies) |
 | [0541-reverse-string-ii](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0541-reverse-string-ii) |
+| [0881-boats-to-save-people](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 ## Queue
 |  |
@@ -359,6 +362,7 @@
 | [0334-increasing-triplet-subsequence](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0334-increasing-triplet-subsequence) |
 | [0455-assign-cookies](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0561-array-partition) |
+| [0881-boats-to-save-people](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0881-boats-to-save-people) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 ## Counting Sort
 |  |
@@ -488,4 +492,8 @@
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0287-find-the-duplicate-number) |
+## Timsort
+|  |
+| ------- |
+| [0881-boats-to-save-people](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0881-boats-to-save-people) |
 <!---LeetCode Topics End-->
