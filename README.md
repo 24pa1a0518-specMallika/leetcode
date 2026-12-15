@@ -105,6 +105,7 @@
 | [0561-array-partition](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0561-array-partition) |
 | [0575-distribute-candies](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0575-distribute-candies) |
 | [0645-set-mismatch](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0645-set-mismatch) |
+| [0674-longest-continuous-increasing-subsequence](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0697-degree-of-an-array](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0697-degree-of-an-array) |
 | [0704-binary-search](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0713-subarray-product-less-than-k) |
