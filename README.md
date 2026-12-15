@@ -488,11 +488,13 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0100-same-tree) |
 | [0463-island-perimeter](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0463-island-perimeter) |
 | [0733-flood-fill](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0733-flood-fill) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0100-same-tree) |
 | [0463-island-perimeter](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0463-island-perimeter) |
 | [0733-flood-fill](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0733-flood-fill) |
 ## Longest Increasing Subsequence
@@ -511,4 +513,12 @@
 |  |
 | ------- |
 | [0316-remove-duplicate-letters](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0316-remove-duplicate-letters) |
+## Tree
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0100-same-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0100-same-tree) |
 <!---LeetCode Topics End-->
