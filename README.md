@@ -277,6 +277,7 @@
 | [0709-to-lower-case](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0709-to-lower-case) |
 | [0771-jewels-and-stones](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0771-jewels-and-stones) |
 | [0819-most-common-word](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0819-most-common-word) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1154-day-of-the-year](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/1154-day-of-the-year) |
 | [1446-consecutive-characters](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/1446-consecutive-characters) |
@@ -375,6 +376,7 @@
 | [0455-assign-cookies](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0561-array-partition) |
 | [0881-boats-to-save-people](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0881-boats-to-save-people) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 ## Counting Sort
 |  |
@@ -473,6 +475,7 @@
 | [0020-valid-parentheses](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0316-remove-duplicate-letters](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0316-remove-duplicate-letters) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Bracket Sequences
 |  |
@@ -480,6 +483,7 @@
 | [0020-valid-parentheses](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0032-longest-valid-parentheses) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Linked List
 |  |
 | ------- |
