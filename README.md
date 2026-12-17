@@ -224,6 +224,7 @@
 | [0169-majority-element](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0290-word-pattern) |
 | [0349-intersection-of-two-arrays](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0349-intersection-of-two-arrays) |
@@ -263,6 +264,7 @@
 | [0151-reverse-words-in-a-string](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0168-excel-sheet-column-title](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0171-excel-sheet-column-number) |
+| [0242-valid-anagram](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0290-word-pattern) |
 | [0316-remove-duplicate-letters](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0316-remove-duplicate-letters) |
 | [0344-reverse-string](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0344-reverse-string) |
@@ -290,6 +292,7 @@
 | [0169-majority-element](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/24pa1a0518-specMallika/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
